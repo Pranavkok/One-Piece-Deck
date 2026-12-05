@@ -1,0 +1,104 @@
+{
+  "name": "straw-hat-deck",
+  "displayName": "One Piece Deck",
+  "description": "Bring 30 roaming One Piece characters to Explorer with interactive manga dialogue and arc outfits.",
+  "version": "0.5.4",
+  "icon": "media/one-piece-deck.png",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "publisher": "straw-hat-deck",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "vscode:prepublish": "npm run build"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "strawHat.open",
+        "title": "One Piece Deck: Open Deck"
+      },
+      {
+        "command": "strawHat.add",
+        "title": "Add Crewmate",
+        "category": "One Piece Deck",
+        "icon": "$(add)"
+      },
+      {
+        "command": "strawHat.random",
+        "title": "Add Random Crewmate",
+        "category": "One Piece Deck",
+        "icon": {
+          "light": "media/shuffle-light.svg",
+          "dark": "media/shuffle-dark.svg"
+        }
+      },
+      {
+        "command": "strawHat.remove",
+        "title": "Remove Crewmate",
+        "category": "One Piece Deck",
+        "icon": "$(trash)"
+      },
+      {
+        "command": "strawHat.costume",
+        "title": "Change Arc Outfit",
+        "category": "One Piece Deck",
+        "icon": "$(symbol-color)"
+      },
+      {
+        "command": "strawHat.removeAll",
+        "title": "Remove All Crewmates",
+        "category": "One Piece Deck",
+        "icon": "$(clear-all)"
+      }
+    ],
+    "views": {
+      "explorer": [
+        {
+          "type": "webview",
+          "id": "strawHat.crew",
+          "name": "One Piece Deck",
+          "visibility": "visible",
+          "icon": "media/hat.svg"
+        }
+      ]
+    },
+    "menus": {
+      "view/title": [
+        {
+          "command": "strawHat.add",
+          "when": "view == strawHat.crew",
+          "group": "navigation@1"
+        },
+        {
+          "command": "strawHat.random",
+          "when": "view == strawHat.crew",
+          "group": "navigation@2"
+        },
+        {
+          "command": "strawHat.remove",
+          "when": "view == strawHat.crew",
+          "group": "navigation@3"
+        },
+        {
+          "command": "strawHat.costume",
+          "when": "view == strawHat.crew",
+          "group": "navigation@3"
+        },
+        {
+          "command": "strawHat.removeAll",
+          "when": "view == strawHat.crew",
+          "group": "navigation@4"
+        }
+      ]
+    }
+  }
+}

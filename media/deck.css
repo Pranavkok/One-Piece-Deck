@@ -1,0 +1,8 @@
+html,body,main{height:100%;margin:0;padding:0;overflow:hidden;background:var(--vscode-sideBar-background)}
+main{position:relative}
+.actor{position:absolute;left:0;bottom:0;width:auto;height:min(var(--actor-height,90px),100%);max-width:100%;padding:0;border:0;background:transparent;cursor:pointer;will-change:transform}
+.actor img{display:block;width:auto;height:100%;max-width:100%;object-fit:contain;object-position:center bottom;pointer-events:none}
+.actor:focus-visible{outline:1px solid var(--vscode-focusBorder);outline-offset:-2px}
+#speech{position:absolute;z-index:2;box-sizing:border-box;width:max-content;max-width:min(162px,calc(100% - 6px));padding:6px 12px;border:2px solid #171717;border-radius:18px;background:white;color:#171717;box-shadow:1px 2px 0 #171717;font:italic bold 12px/1.15 system-ui,sans-serif;text-transform:uppercase;text-align:center;pointer-events:none}
+#speech:empty{display:none}
+#speech::after{content:"";position:absolute;bottom:-7px;left:calc(var(--tail) - 6px);width:9px;height:9px;background:white;border-right:2px solid #171717;border-bottom:2px solid #171717;transform:skewY(18deg) rotate(35deg)}
