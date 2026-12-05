@@ -1,11 +1,11 @@
 {
-  "name": "straw-hat-deck",
+  "name": "one-piece-deck",
   "displayName": "One Piece Deck",
   "description": "Bring 30 roaming One Piece characters to Explorer with interactive manga dialogue and arc outfits.",
-  "version": "0.5.4",
+  "version": "0.5.5",
   "icon": "media/one-piece-deck.png",
   "license": "SEE LICENSE IN LICENSE.txt",
-  "publisher": "straw-hat-deck",
+  "publisher": "one-piece-deck",
   "engines": {
     "vscode": "^1.85.0"
   },
@@ -23,17 +23,17 @@
   "contributes": {
     "commands": [
       {
-        "command": "strawHat.open",
+        "command": "onePieceDeck.open",
         "title": "One Piece Deck: Open Deck"
       },
       {
-        "command": "strawHat.add",
+        "command": "onePieceDeck.add",
         "title": "Add Crewmate",
         "category": "One Piece Deck",
         "icon": "$(add)"
       },
       {
-        "command": "strawHat.random",
+        "command": "onePieceDeck.random",
         "title": "Add Random Crewmate",
         "category": "One Piece Deck",
         "icon": {
@@ -42,19 +42,19 @@
         }
       },
       {
-        "command": "strawHat.remove",
+        "command": "onePieceDeck.remove",
         "title": "Remove Crewmate",
         "category": "One Piece Deck",
         "icon": "$(trash)"
       },
       {
-        "command": "strawHat.costume",
+        "command": "onePieceDeck.costume",
         "title": "Change Arc Outfit",
         "category": "One Piece Deck",
         "icon": "$(symbol-color)"
       },
       {
-        "command": "strawHat.removeAll",
+        "command": "onePieceDeck.removeAll",
         "title": "Remove All Crewmates",
         "category": "One Piece Deck",
         "icon": "$(clear-all)"
@@ -64,7 +64,7 @@
       "explorer": [
         {
           "type": "webview",
-          "id": "strawHat.crew",
+          "id": "onePieceDeck.crew",
           "name": "One Piece Deck",
           "visibility": "visible",
           "icon": "media/hat.svg"
@@ -74,28 +74,28 @@
     "menus": {
       "view/title": [
         {
-          "command": "strawHat.add",
-          "when": "view == strawHat.crew",
+          "command": "onePieceDeck.add",
+          "when": "view == onePieceDeck.crew",
           "group": "navigation@1"
         },
         {
-          "command": "strawHat.random",
-          "when": "view == strawHat.crew",
+          "command": "onePieceDeck.random",
+          "when": "view == onePieceDeck.crew",
           "group": "navigation@2"
         },
         {
-          "command": "strawHat.remove",
-          "when": "view == strawHat.crew",
+          "command": "onePieceDeck.remove",
+          "when": "view == onePieceDeck.crew",
           "group": "navigation@3"
         },
         {
-          "command": "strawHat.costume",
-          "when": "view == strawHat.crew",
+          "command": "onePieceDeck.costume",
+          "when": "view == onePieceDeck.crew",
           "group": "navigation@3"
         },
         {
-          "command": "strawHat.removeAll",
-          "when": "view == strawHat.crew",
+          "command": "onePieceDeck.removeAll",
+          "when": "view == onePieceDeck.crew",
           "group": "navigation@4"
         }
       ]

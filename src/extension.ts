@@ -47,7 +47,7 @@ async function chooseCostume(name:string,current?:string):Promise<string|undefin
 }
 
 exports.activate = function(context: ExtensionContext) {
-  const open = () => vscode.commands.executeCommand('strawHat.crew.focus');
+  const open = () => vscode.commands.executeCommand('onePieceDeck.crew.focus');
   let crew = context.globalState.get<(string|Member)[]>('crew',['Luffy']).flatMap(entry=>{
     if(typeof entry==='string') return names.includes(entry)?[member(entry)]:[];
     if(!entry || !names.includes(entry.name))return [];
@@ -68,37 +68,37 @@ exports.activate = function(context: ExtensionContext) {
     return (await vscode.window.showQuickPick(items,{placeHolder}))?.actor;
   }
   context.subscriptions.push(
-    vscode.commands.registerCommand('strawHat.add',async () => {
+    vscode.commands.registerCommand('onePieceDeck.add',async () => {
       const name = await vscode.window.showQuickPick(names,{placeHolder:'Search One Piece characters'});
       if(!name)return;
       const costume = await chooseCostume(name);
       if(costume) { await update([...crew,member(name,costume)]); await open(); }
     }),
-    vscode.commands.registerCommand('strawHat.random',async () => {
+    vscode.commands.registerCommand('onePieceDeck.random',async () => {
       const name = names[Math.floor(Math.random()*names.length)];
       const choices = outfits(name);
       await update([...crew,member(name,choices[Math.floor(Math.random()*choices.length)])]);
       await open();
     }),
-    vscode.commands.registerCommand('strawHat.costume',async () => {
+    vscode.commands.registerCommand('onePieceDeck.costume',async () => {
       const pick = await pickMember('Change which crewmate’s costume?');
       if(!pick)return;
       if(!arcs[pick.name])return vscode.window.showInformationMessage(pick.name+' currently has only the Classic look.');
       const costume = await chooseCostume(pick.name,pick.costume);
       if(costume) await update(crew.map(actor=>actor.id===pick.id?{...actor,costume}:actor));
     }),
-    vscode.commands.registerCommand('strawHat.removeAll', () => update([])),
-    vscode.commands.registerCommand('strawHat.remove',async () => {
+    vscode.commands.registerCommand('onePieceDeck.removeAll', () => update([])),
+    vscode.commands.registerCommand('onePieceDeck.remove',async () => {
       const pick = await pickMember('Remove a crewmate');
       if(pick) await update(crew.filter(actor=>actor.id!==pick.id));
     })
   );
   const status = vscode.window.createStatusBarItem(vscode.StatusBarAlignment.Left, 1);
   status.text = '$(compass) One Piece Deck';
-  status.command = 'strawHat.open';
+  status.command = 'onePieceDeck.open';
   status.show();
-  context.subscriptions.push(status,vscode.commands.registerCommand('strawHat.open',open),
-    vscode.window.registerWebviewViewProvider('strawHat.crew',{
+  context.subscriptions.push(status,vscode.commands.registerCommand('onePieceDeck.open',open),
+    vscode.window.registerWebviewViewProvider('onePieceDeck.crew',{
       resolveWebviewView(view: WebviewView) {
         const web = view.webview;
         const uri = (file:string) => web.asWebviewUri(vscode.Uri.joinPath(context.extensionUri,file));
