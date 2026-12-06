@@ -174,15 +174,27 @@ function sprite(name:string,costume:string) {
   return document.body.dataset.assets+'/'+name+suffix+'.png';
 }
 const heights:Record<string,number> = {'Hattori':48,'Tony Tony Chopper':62,'Kozuki Momonosuke':68,'Big Mom':100,'Bartholomew Kuma':100,'Franky':98,'Jimbei':96};
+const flashbackHeights:Record<string,number> = {
+  'Arlong Park - Oykot Rescue': 38,
+  'Arlong Park - Childhood Hand-Me-Downs': 58,
+  'Ohara - Childhood': 58,
+  'Enies Lobby - Fugitive Flashback': 58,
+  'Enies Lobby - Runaway at Sixteen': 79
+};
+function showOutfit(button:HTMLButtonElement, img:HTMLImageElement, name:string, costume:string) {
+  const height = flashbackHeights[costume] ?? heights[name];
+  if(height) button.style.setProperty('--actor-height',height+'px');
+  else button.style.removeProperty('--actor-height');
+  img.src = sprite(name,costume);
+}
 function add(id:string,name:string,costume:string) {
   const button = document.createElement('button');
   button.className = 'actor';
   button.title = name;
-  if(heights[name]) button.style.setProperty('--actor-height',heights[name]+'px');
   button.setAttribute('aria-label','Greet '+name);
   button.setAttribute('aria-pressed','false');
   const img = document.createElement('img');
-  img.src = sprite(name,costume);
+  showOutfit(button,img,name,costume);
   img.alt = '';
   button.append(img);
   document.querySelector('#actors')!.append(button);
@@ -200,7 +212,7 @@ window.addEventListener('message',({data})=>{
     if(index>=0) {
       const actor = remaining.splice(index,1)[0];
       if(actor.costume!==costume) {
-        actor.button.querySelector('img')!.src = sprite(name,costume);
+        showOutfit(actor.button,actor.button.querySelector('img')!,name,costume);
         actor.costume = costume;
       }
       crew.push(actor);

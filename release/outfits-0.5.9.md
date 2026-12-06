@@ -1,0 +1,132 @@
+# New Nami and Robin outfits in 0.5.9
+
+## Nami
+
+- [ ] Orange Town - Pirate Thief
+- [ ] Baratie - WB Jersey
+- [ ] Arlong Park - Cocoyasi
+- [ ] Arlong Park - Borrowed Straw Hat
+- [ ] Arlong Park - Tattoo Removal
+- [ ] Arlong Park - Farewell
+- [ ] Arlong Park - Oykot Rescue
+- [ ] Arlong Park - Childhood Hand-Me-Downs
+- [ ] Loguetown - Navigator
+- [ ] Loguetown - Boutique Coat
+- [ ] Loguetown - Boutique Gown
+- [ ] Reverse Mountain - Rain Cape
+- [ ] Reverse Mountain - Heart Top
+- [ ] Whisky Peak - Sailing
+- [ ] Little Garden - Landing
+- [ ] Little Garden - After the Fire
+- [ ] Little Garden - Borrowed Jacket
+- [ ] Little Garden - Departure
+- [ ] Drum Island - Sickbay
+- [ ] Drum Island - Checkered Parka
+- [ ] Drum Island - Infirmary
+- [ ] Drum Island - Castle Hall
+- [ ] Drum Island - Kureha's Coat
+- [ ] Alabasta - Voyage
+- [ ] Alabasta - Approach
+- [ ] Alabasta - Desert Cloak
+- [ ] Alabasta - Dancer
+- [ ] Alabasta - Battle Skirt
+- [ ] Alabasta - Palace
+- [ ] Alabasta - Farewell
+- [ ] Jaya - Mock Town
+- [ ] Skypiea - Angel Beach
+- [ ] Skypiea - Upper Yard
+- [ ] Skypiea - Celebration
+- [ ] Skypiea - Departure
+- [ ] Long Ring Long Land - Davy Back Fight
+- [ ] Water 7 - Voyage
+- [ ] Water 7 - Shipyard
+- [ ] Enies Lobby - Rocketman
+- [ ] Enies Lobby - Tower Battle
+- [ ] Post-Enies Lobby - Galley-La
+- [ ] Post-Enies Lobby - Pool
+- [ ] Post-Enies Lobby - Sunny Departure
+- [ ] Thriller Bark - Landing
+- [ ] Thriller Bark - Mansion
+- [ ] Thriller Bark - Perona's Clothes
+- [ ] Thriller Bark - Banquet
+- [ ] Thriller Bark - Departure
+- [ ] Sabaody - Archipelago
+- [ ] Weatheria - Arrival
+- [ ] Weatheria - Weather Study
+- [ ] Post-War - Moody Shirt
+- [ ] Fish-Man Island - Departure
+- [ ] Fish-Man Island - Ascent
+- [ ] Punk Hazard - Storm
+- [ ] Punk Hazard - Landing
+- [ ] Punk Hazard - Winter Coat
+- [ ] Punk Hazard - Farewell
+- [ ] Punk Hazard - Heat Shirt
+- [ ] Dressrosa - Sunny Watch
+- [ ] Dressrosa - Shogun Game
+- [ ] Zou - Arrival
+- [ ] Zou - Mink Dress
+- [ ] Zou - Rescue Voyage
+- [ ] Zou - Cold Weather Voyage
+- [ ] Whole Cake Island - Voyage
+- [ ] Whole Cake Island - Chocolat Town
+- [ ] Whole Cake Island - Sea Ant Armor
+- [ ] Whole Cake Island - Prison Escape
+- [ ] Whole Cake Island - Escape
+- [ ] Levely - Back at Sea
+- [ ] Wano - Voyage
+- [ ] Wano - Bathhouse Kimono
+- [ ] Wano - Armored Kunoichi
+- [ ] Wano - Beast Pirates Disguise
+- [ ] Wano - Festival
+- [ ] Wano - Samurai Farewell
+- [ ] Wano - Departure
+- [ ] Egghead - Winter Sea
+- [ ] Egghead - Island Landing
+- [ ] Egghead - Departure
+- [ ] Elbaph - Viking
+
+## Robin
+
+- [ ] Ohara - Childhood
+- [ ] Whisky Peak - Miss All Sunday
+- [ ] Alabasta - Joining the Crew
+- [ ] Skypiea - Departure
+- [ ] Long Ring Long Land - Davy Back Fight
+- [ ] Long Ring Long Land - Aokiji
+- [ ] Long Ring Long Land - Recovery
+- [ ] Water 7 - CP9 Cloak
+- [ ] Enies Lobby - Tower of Justice
+- [ ] Enies Lobby - Fugitive Flashback
+- [ ] Enies Lobby - Runaway at Sixteen
+- [ ] Post-Enies Lobby - Galley-La
+- [ ] Post-Enies Lobby - Departure
+- [ ] Thriller Bark - Banquet
+- [ ] Thriller Bark - Departure
+- [ ] Sabaody - Archipelago
+- [ ] Tequila Wolf - Prisoner
+- [ ] Tequila Wolf - Liberation
+- [ ] Punk Hazard - Sunny
+- [ ] Punk Hazard - Burning Lands
+- [ ] Punk Hazard - Frozen Lands
+- [ ] Punk Hazard - Farewell
+- [ ] Punk Hazard - Departure
+- [ ] Dressrosa - Voyage
+- [ ] Dressrosa - Green Bit
+- [ ] Dressrosa - Operation SOP
+- [ ] Dressrosa - Cavendish's Coat
+- [ ] Dressrosa - Corrida
+- [ ] Zou - Arrival
+- [ ] Wano - Arrival
+- [ ] Wano - Bathhouse Kimono
+- [ ] Wano - Raid Kunoichi
+- [ ] Wano - Revolutionary Training Flashback
+- [ ] Wano - Beast Pirates Disguise
+- [ ] Wano - Festival
+- [ ] Wano - Palace
+- [ ] Wano - Departure
+- [ ] Egghead - Winter Sea
+- [ ] Egghead - Landing
+- [ ] Egghead - Departure
+- [ ] Elbaph - Arrival
+- [ ] Elbaph - Saul Reunion
+- [ ] Elbaph - Viking

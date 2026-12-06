@@ -2,7 +2,7 @@
   "name": "one-piece-deck",
   "displayName": "One Piece Deck",
   "description": "Bring 30 roaming One Piece characters to Explorer with interactive manga dialogue and arc outfits.",
-  "version": "0.5.5",
+  "version": "0.5.9",
   "icon": "media/one-piece-deck.png",
   "license": "SEE LICENSE IN LICENSE.txt",
   "publisher": "one-piece-deck",
@@ -100,5 +100,22 @@
         }
       ]
     }
-  }
+  },
+  "keywords": [
+    "one piece",
+    "one-piece",
+    "anime",
+    "luffy",
+    "zoro",
+    "sanji",
+    "nami",
+    "robin",
+    "usopp",
+    "straw hat",
+    "pirates",
+    "companions",
+    "pets",
+    "manga",
+    "characters"
+  ]
 }
